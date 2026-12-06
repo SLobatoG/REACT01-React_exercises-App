@@ -1,0 +1,10 @@
+.ejercicio9-list {
+    list-style: none;
+    padding: 0;
+}
+.ejercicio9-item {
+    margin: 6px 0;
+}
+.ejercicio9-button {
+    margin-left: 5px;
+}
